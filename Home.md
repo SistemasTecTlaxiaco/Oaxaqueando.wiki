@@ -1,4 +1,4 @@
-# **Bienvenidos**
+# **Bienvenido**
 
 
 ## Oaxaqueando te da la Bienvenida a su Wiki :wave: 
@@ -26,7 +26,7 @@ ___
   |@NataliaSantiago| Lider del Proyecto :+1:
   |@ObedG      |Programador y Analista :computer: :question:
   |@Litzy-12 | Diseñadora :dizzy:
-  |@Christoherg2| Tester ::mag:
+  |@Christoherg2| Tester :mag:
 ___
 
 ### Documentación
