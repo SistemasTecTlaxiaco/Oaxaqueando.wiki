@@ -8,7 +8,7 @@ Bienvenido a la Wiki de Oaxaqueando estas páginas están destinadas principalme
 Si está buscando más información sobre el uso de nuestra Aplicación, consulte la barra lateral (a la derecha) para obtener detalles sobre la gestión de proyectos, la contribución al código y la documentación.
 
 ![Oaxaqueando](https://user-images.githubusercontent.com/62117067/100479481-fe614980-30b3-11eb-9b72-2d79d3b12eec.png)
-
+![IMG-20201207-WA0025](https://user-images.githubusercontent.com/65927298/101389901-b4cce780-3887-11eb-80bc-270c57be68d5.jpg)
 ___
 *Links*
 
