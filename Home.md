@@ -29,13 +29,6 @@ ___
   |@Christoherg2| Tester :mag:
 ___
 
-### Documentación
-- [x] Documento de Arquitectura de Software
-- [x] Documento de Requisitos del Sistema
-- [x] Tablero Kanban
-
-___
-
 > **La calidad de un producto es lo que el consumidor final percibirá, un producto de mala calidad será mucho menos vendible.** ~*Steve Jobs* 
 
 	
