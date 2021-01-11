@@ -1,14 +1,27 @@
 **### INTRODUCCIÓN **
+
 **### ALCANCE DE LA ARQUITECTURA **
+
 **### OBJETIVOS DE LA ARQUITECTURA **
+
 **### INTERFAZ GRÁFICA (MOKUPS **
+
 **### DIAGRAMA DE CLASES **
+
 **### DIAGRAMA DE SECUENCIA **
+
 **### Vista se Datos (Diagrama Relacional) **
+
 **### DIAGRAMA DE COMPONENTES **
+
 **### DIAGRAMA DE ESTADOS **
+
 **### DIAGRAMA DE DESPLIEGUE  **
+
 **### MODELO VISTA CONTROLADOR **
+
 **### Resultado **
+
 **### CONCLUSIÓN **
+
 **### BIBLIOGRAFÍA **
