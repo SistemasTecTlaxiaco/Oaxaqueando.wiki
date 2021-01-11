@@ -1,4 +1,4 @@
-### **INTRODUCCIÓN **
+### **INTRODUCCIÓN**
 
 **### ALCANCE DE LA ARQUITECTURA **
 
