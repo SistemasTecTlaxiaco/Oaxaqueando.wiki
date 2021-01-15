@@ -116,7 +116,7 @@ Personal: cada parte asume, a título exclusivo el carácter de patrono o empres
 
 Interlocutores válidos: para llevar a cabo las comunicaciones necesarias durante la ejecución del contrato se nombran como interlocutores válidos: 
 
-![image](https://user-images.githubusercontent.com/62117067/104771575-2118f180-5738-11eb-89dc-9a62c2a8057f.png)
+![image](https://user-images.githubusercontent.com/62117067/104773391-9ab1df00-573a-11eb-9a06-c297ac2a4b51.png)
 
 Efecto: El presente contrato surtirá efecto a partir de la fecha de su firma.
 Cesión del contrato: Las partes no pueden ceder, transferir ni delegar el presente contrato
