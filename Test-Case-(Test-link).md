@@ -49,47 +49,13 @@ Verificar el correcto ensamblaje entre los distintos módulos que componen la so
  
 ### Desplegar productos  
 
-
-
-Objetivos   asociados | OBJ-04   Gestionar información de los productos
--- | --
-Requisitos   asociados | RI-04   Información de los datos del producto
-Descripción | El sistema proveerá la información de   los productos requeridos deben estar previamente registrados en el sistema
-Precondición | Los datos de los productos requeridos   deben estar previamente registrados en el sistema.
-Secuencia   normal | Paso | Acción
-1 | El   cliente elige el producto deseado
-2 | El   cliente solicita la información del producto
-3 | El   sistema muestra los datos
-Postcondición |   | El   sistema muestra productos relacionados al requerido por el usuario.
-Excepciones |   | -              Si el   producto no está registrado o no se encuentran coincidencias, no se arroja   ningún dato.    -              Si el   producto se encuentra agotado se mostrará la restricción correspondiente.
-Rendimiento |   | 5   segundos
-Frecuencia   esperada |   | 2500   veces/día
-Estabilidad |   | Alta
-Comentarios |   | La   frecuencia puede varia continuamente.
-Resultados      de prueba | la | -              El   sistema realiza efectivamente la búsqueda de productos.    -              El   diseño de la página no coincide con la de las páginas anteriores
-Veredicto |   | No aprobado, en revisión
+![image](https://user-images.githubusercontent.com/62117067/104828167-e98b7180-582b-11eb-95c7-cba936d96b14.png)
 
 
 
 ### Ingresar a la página.  
 
-Objetivos   asociados | OBJ-05   Gestionar información de los usuarios
--- | --
-Requisitos   asociados | RI-03   Información de los usuarios
-Descripción | El   sistema permitirá el ingreso de los usuarios a través del Loguin.
-Precondición | El   usuario debe estar registrado previamente en la página,
-Secuencia   normal | Paso | Acción
-1 | El   usuario ingresa su usuario y contraseña
-2 | El   sistema valida la información,
-3 | El   sistema permite el acceso a la plataforma
-Postcondición |   | El   sistema despliega la página de inicio para el usuario.
-Excepciones |   | -              Si el   usuario no está registrado, el sistema solicitará que se registre.    -              Si los   datos son erróneos, el sistema le notificará al usuario para rectificar los   mismos.
-Rendimiento |   | 5   segundos
-Frecuencia   esperada |   | 2500   veces/día
-Estabilidad |   | Alta
-Comentarios |   | La   frecuencia puede varia continuamente.
-Resultados      de prueba | la | -              El   sistema realizó la operación con éxito y sin presentar errores.    -              El   tiempo de ejecución está dentro del promedio
-Veredicto |   | Aprobado
+![image](https://user-images.githubusercontent.com/62117067/104828191-2a838600-582c-11eb-9330-9d4e6c9f1702.png)
 
 ### *Test Rail*  
 
