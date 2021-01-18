@@ -1,5 +1,4 @@
 # Costos de desarrollo del proyecto
-
 ![image](https://user-images.githubusercontent.com/62117067/104517190-31f02880-55bb-11eb-8632-6e43592493cb.png)
 
 Para realizar la estimación de costos para un proyecto existen diferentes plantillas para poder adaptarse mejor según lo requiera, se utilizó el programa de Office Excel. 
