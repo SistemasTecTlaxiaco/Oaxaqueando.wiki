@@ -1,6 +1,9 @@
 # Definición de actores
-## Administrador 
-![image](https://user-images.githubusercontent.com/62117067/104382810-6a78ff00-54f4-11eb-8f8a-632caeb049d2.png)
+![image](https://user-images.githubusercontent.com/62117067/104613120-84c5f080-564c-11eb-8123-7f84ecdc6860.png)
 
-## Usuario 
-![image](https://user-images.githubusercontent.com/62117067/104382976-b3c94e80-54f4-11eb-8213-63dce1e2664a.png)
+![image](https://user-images.githubusercontent.com/62117067/104613194-9909ed80-564c-11eb-9b96-f4df55533a04.png)
+
+![image](https://user-images.githubusercontent.com/62117067/104613299-b8087f80-564c-11eb-8783-ecf19bd7000b.png)
+
+![image](https://user-images.githubusercontent.com/62117067/104613531-f140ef80-564c-11eb-87fe-ae9095d5f221.png)
+
