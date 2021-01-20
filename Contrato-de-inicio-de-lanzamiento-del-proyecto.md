@@ -18,12 +18,15 @@ II. Que Víctor Hugo Diaz está interesada en contratar a AppsTegnology, un sist
 
 III. Que, en base a lo anterior, ambas partes acuerdan la suscripción del presente contrato que se regirá de acuerdo con los siguientes:
 PACTOS Y ESTIPULACIONES:
+
 PRIMERA. - DEFINICIONES
 Por mantenimiento correctivo se entiende en este contrato el definido en el estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para corregir fallos descubiertos”.
 
 Por mantenimiento adaptativo o perfectivo, en este contrato se entiende el así definido en el mismo estándar técnico de mantenimiento de software IEEE 1219-1998: “Modificaciones realizadas a un producto de software después de su entrega para adaptar su funcionamiento a nuevas condiciones del entorno de operación, o para ampliar o modificar su funcionamiento”.
+
 SEGUNDA. - OBJETO
 El objeto del presente contrato es el desarrollo por parte de AppsTegnology, del sistema de software del proyecto denominado Mytec.
+
 TERCERA CICLO DE DESARROLLO
 La construcción del sistema de software objeto de este contrato se llevará a cabo de forma iterativa e incremental, de forma que AppsTegnology ejecutará ciclos de programación sucesivos, y al final de cada uno entregará según las estipulaciones del apartado CUARTO la parte desarrollada.
 
@@ -37,6 +40,7 @@ c)	Fecha límite para la entrega del software según las estipulaciones del apar
 d)	Precio y forma de pago convenido por las partes por el desarrollo e integración en los equipos de producción del producto de software desarrollado.
 e)	Condiciones de penalización o garantía que pudieran resultar aplicables por retrasos en la entrega del producto de software desarrollado.
 f)	Cuando proceda, indicación de si se trata de la última fase de desarrollo prevista por Víctor Hugo Diaz, y que, por tanto, tras su entrega y validación según Las estipulaciones CUARTA Y QUINTA de este contrato, se dará fin al mismo.
+
 CUARTA. - ENTREGA DE LOS PRODUCTOS DE SOFTWARE.
 Al final de cada iteración o ciclo de programación AppsTegnology, procederá a la entrega del sistema.
 A los efectos y finalidad de este contrato, por entrega se entiende:
@@ -45,20 +49,26 @@ a)	Integración e instalación en estado de funcionamiento correcto, por parte d
 b)	Entrega de AppsTegnology a Víctor Hugo Diaz, en formato digital, todos los productos y subproductos de software desarrollados: código fuente, ejecutables en su caso, y documentación desarrollada: diseño, análisis, pruebas...
 
 Se considerará por entregada una parte del sistema cuando se encuentre instalada y en condiciones de operar sin errores aparentes, y entregados en formato digital los productos y sub-productos de software generados en el ciclo de desarrollo.
+
 QUINTA.- VALIDACIÓN DE LAS ENTREGAS PARCIALES.
+
 Tras la entrega de cada parte del sistema, Víctor Hugo Diaz dispondrá de 6 días naturales para realizar las pruebas de verificación y validación que estime oportunas.
 Si durante las pruebas encontrara errores o deficiencias, lo notificará por escrito a AppsTegnology, para que proceda a contrastarlos y subsanarlos.
 Si fuera necesario subsanar errores, AppsTegnology una vez realizados los arreglos, procederá a una nueva entrega.
 Si los errores detectados afectan a funcionalidades básicas para el funcionamiento del sistema Appstecnology, e implican que no puede ponerse en explotación el subsistema desarrollado, la fecha de la entrega con los errores subsanados es la que se computará como fecha de entrega válida, y tras la cual Víctor Hugo Diaz dispondrá nuevamente de 8 días naturales para realizar pruebas de verificación y validación.
 Si pasados 10 días naturales tras la entrega Víctor Hugo Diaz no indicara problemas o deficiencias, se entenderá que la entrega ha sido validada por Víctor Hugo Diaz.
+
 SEXTA. - PROPIEDAD INTELECTUAL
+
 Corresponden a Víctor Hugo Diaz cualesquiera derechos de explotación derivados de la Ley de Propiedad Intelectual, tanto del sistema programado, como de los subsistemas que lo integran, y que igualmente hayan sido desarrollados por AppsTegnology, así como de todos los subproductos: documentación técnica de análisis y diseño, documentación de planificación y pruebas, etc.
 AppsTegnology garantiza que los trabajos y servicios prestados a Víctor Hugo Diaz por el objeto de este contrato no infringen ni vulneran los derechos de propiedad intelectual o industrial o cualesquiera otros derechos legales o contractuales de terceros.
+
 SÉPTIMA. - GARANTÍA
 Una vez entregada y validada cada parte, se iniciará un periodo de garantía del correcto funcionamiento y adecuación a los requisitos de rendimiento y calidad de 6 meses.
 La garantía cubrirá el servicio de mantenimiento correctivo por parte de AppsTegnology, con un tiempo de respuesta a las notificaciones de incidencias inferior a las 15 horas laborables desde la notificación, y un tiempo de reparación acorde al esfuerzo técnico necesario para su reparación.
 
 La garantía no cubre operaciones de mantenimiento adaptativo o perfectivo.
+
 OCTAVA. - RESOLUCIÓN DEL CONTRATO
 El presente contrato quedará resuelto al producirse alguna de las siguientes causas:
 a)	Entrega y validación de la parte del desarrollo consignada como última en el contrato de requisitos de dicha parte.
