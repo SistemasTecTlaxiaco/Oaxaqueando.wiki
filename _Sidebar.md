@@ -22,7 +22,7 @@ ___
 ## [Requisitos No Funcionales ](https://github.com/Christopherg2/Oaxaqueando/wiki/Requisitos-no-Funcionales)
 ## [Matriz de Rastreabilidad ](https://github.com/Christopherg2/Oaxaqueando/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
 ## [Contrato Inicio de Lanzamiento](https://github.com/Christopherg2/Oaxaqueando/wiki/Contrato-de-inicio-de-lanzamiento-del-proyecto)
-## [Prototipo de Realidad Aumentada](https://github.com/SistemasTecTlaxiaco/Oaxaqueando/wiki/Prototipo-de-Realidad-Aumentada-(RA)) 
+## [Prototipo de Realidad Aumentada (RA)](https://github.com/SistemasTecTlaxiaco/Oaxaqueando/wiki/Prototipo-de-Realidad-Aumentada-(RA)) 
 ## [Planeación ](https://github.com/Christopherg2/Oaxaqueando/wiki/Planeaci%C3%B3n)
 ## [Estructura de Desglose de Proyecto](https://github.com/Christopherg2/Oaxaqueando/wiki/Estructura-de-desglose-de-proyecto)
 ## [Diagrama de Actividades de Gantt](https://github.com/Christopherg2/Oaxaqueando/wiki/Diagrama-de-actividades-de-Gantt)
