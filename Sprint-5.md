@@ -2,60 +2,49 @@
 
 # Diseño
 
+Para la implementación de la realidad aumentada en nuestra plataforma de comercio electrónico, se propuso la idea de diseñar un módulo en donde el usuario al encontrarse en cierto lugar distintivo de la región o ciudad pudiera activar un modo de RA en donde pudiera observar algún producto destacado de la región y un poco de información acerca del mismo, por lo tanto, se realizó el prototipo para plasmar la idea que se tenía.
+
 ![WhatsApp Image 2021-07-05 at 9 52 19 AM](https://user-images.githubusercontent.com/65592160/124498161-86fa4380-dd81-11eb-8b13-e4f3f57e6420.jpeg)
 
 *Ilustración 153 Diseño Sprint 5*
 
-# Codificación
-
-![WhatsApp Image 2021-07-05 at 9 53 04 AM](https://user-images.githubusercontent.com/65592160/124498412-e8baad80-dd81-11eb-95e4-6fa5f0ce0334.jpeg)
-
-*Ilustración 154 Codificación Index Sprint 5*
-
-![WhatsApp Image 2021-07-05 at 9 53 37 AM](https://user-images.githubusercontent.com/65592160/124498527-1bfd3c80-dd82-11eb-9879-75956a6f5c63.jpeg)
-
-*Ilustración 155 Codificación Script 1 Sprint 5*
-
-![WhatsApp Image 2021-07-05 at 9 54 00 AM](https://user-images.githubusercontent.com/65592160/124498603-3f27ec00-dd82-11eb-8365-87e215aad2d7.jpeg)
-
-*Ilustración 156 Codificación Script 2 Sprint 5*
-
-![WhatsApp Image 2021-07-05 at 9 55 47 AM](https://user-images.githubusercontent.com/65592160/124498673-55ce4300-dd82-11eb-9dd4-8a159cb453c1.jpeg)
-
-*Ilustración 157 Codificación estilo Sprint 5*
-
-# Modelos 3D
-
-![WhatsApp Image 2021-07-05 at 10 24 22 AM](https://user-images.githubusercontent.com/65592160/124498784-8b732c00-dd82-11eb-9c01-0962fbae9f4e.jpeg)
-
-*Ilustración 158 modelo 3D cemita*
-
-![WhatsApp Image 2021-07-05 at 10 24 50 AM](https://user-images.githubusercontent.com/65592160/124498857-af367200-dd82-11eb-96c3-482b2007f291.jpeg)
-
-*Ilustración 159 modelo 3D quesillo*
+Se comenzó con la creación del primer modelo 3D propuesto para ser mostrado en el módulo.
 
 ![WhatsApp Image 2021-07-05 at 10 25 07 AM](https://user-images.githubusercontent.com/65592160/124498966-d9882f80-dd82-11eb-8486-947496a38c8b.jpeg)
 
-*Ilustración 160 modelo 3D sombrero*
+*Ilustración 154 modelo 3D sombrero*
 
-![cesta](https://user-images.githubusercontent.com/65592160/124499394-8b276080-dd83-11eb-842e-ca04d2f8d1cf.png)
+# Codificación
 
-*Ilustración 161 modelo 3D cesta*
+El primer funcionamiento que se le aplicara al modelo 3D será lograr visualizarlo a través de la cámara, ya que es el requisito para que sea realidad aumentada y se hará uso de librerías AR para su implementación.
 
-# Pruebas
+![WhatsApp Image 2021-07-05 at 9 53 04 AM](https://user-images.githubusercontent.com/65592160/124498412-e8baad80-dd81-11eb-95e4-6fa5f0ce0334.jpeg)
 
-![WhatsApp Image 2021-07-05 at 10 26 45 AM](https://user-images.githubusercontent.com/65592160/124499506-bf9b1c80-dd83-11eb-8f7f-3a9e29d5f928.jpeg)
+*Ilustración 155 Codificación Index Sprint 5*
 
-*Ilustración 162 Prueba 1 modulo RA Sprint 5*
+# Pruebas 
 
-![WhatsApp Image 2021-07-05 at 10 27 51 AM](https://user-images.githubusercontent.com/65592160/124499582-e35e6280-dd83-11eb-83ee-55feef8228c9.jpeg)
+Luego de realizar la codificación de las funciones básicas pasaremos a la etapa de prueba a través de Test Rail, lo primero que se realizara será la declaración de nuestro caso de uso.
 
-*Ilustración 163 Prueba 2 modulo RA Sprint 5*
+![WhatsApp Image 2021-07-09 at 9 29 43 AM](https://user-images.githubusercontent.com/65927298/125094997-596f0c00-e099-11eb-8923-876c7ddd27b4.jpeg)
 
-![WhatsApp Image 2021-07-05 at 10 28 30 AM](https://user-images.githubusercontent.com/65592160/124499697-13a60100-dd84-11eb-9efe-572b88463c33.jpeg)
+*Ilustración 156. Declaración de los casos de uso Sprint 5.*
 
-*Ilustración 164 Prueba 3 modulo RA Sprint 5*
+Luego de esto, describiremos el comportamiento que debería tener nuestro modulo paso por paso
 
-![WhatsApp Image 2021-07-05 at 10 28 50 AM](https://user-images.githubusercontent.com/65592160/124499769-2e787580-dd84-11eb-94a2-52fa2fb74776.jpeg)
+![WhatsApp Image 2021-07-09 at 9 30 14 AM](https://user-images.githubusercontent.com/65927298/125095216-91764f00-e099-11eb-9d4f-d09836bb7d0d.jpeg)
 
-*Ilustración 165 Prueba 4 modulo RA Sprint 5*
+*Ilustración 157. Descripción paso a paso del comportamiento del módulo Sprint 5.*
+
+Ahora bien echaremos a andar la prueba y esperaremos a que termine de analizar nuestro caso
+
+![WhatsApp Image 2021-07-09 at 9 31 31 AM](https://user-images.githubusercontent.com/65927298/125095459-ce424600-e099-11eb-8216-210826fe5adf.jpeg)
+
+*Ilustración 158. Prueba finalizada del comportamiento del módulo Sprint 5.*
+
+Finalmente al lanzar los cambios a través del alojamiento de Heroku, se puede visualizar que ciertamente el comportamiento del módulo es correcto hasta ahora.
+
+![WhatsApp Image 2021-07-09 at 9 32 14 AM](https://user-images.githubusercontent.com/65927298/125095613-fc278a80-e099-11eb-952f-d49d114162fb.jpeg)
+
+*Ilustración 159. Prueba 1 modulo RA Sprint 5.*
+
