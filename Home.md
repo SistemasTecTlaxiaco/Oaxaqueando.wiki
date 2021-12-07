@@ -1,6 +1,5 @@
 # **Bienvenido**
 
-
 ## Oaxaqueando te da la Bienvenida a su Wiki :wave: 
 
 Bienvenido a la Wiki de Oaxaqueando estas páginas están destinadas principalmente para dar una documentación general acerca de nuestro proyecto escolar para que las personas externas nos conozcan. 
