@@ -1,4 +1,4 @@
-# **Bienvenido**
+# **Bienvenid@**
 
 ## Oaxaqueando te da la Bienvenida a su Wiki :wave: 
 
